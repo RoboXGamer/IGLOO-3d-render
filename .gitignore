@@ -1,0 +1,5 @@
+# Only the shipped single-file build and its docs belong in the repo.
+*
+!.gitignore
+!README.md
+!Igloo-Hero.html
