@@ -2,7 +2,7 @@
 
 A real-time WebGL hero section in a **single standalone HTML file** — no build step, no server, no network requests.
 
-Open [`Igloo-Hero.html`](Igloo-Hero.html) in a browser. That is the whole project.
+Open [`index.html`](index.html) in a browser. That is the whole project.
 
 ---
 
